@@ -35,6 +35,15 @@ local.properties
 !debug.keystore
 .kotlin/
 
+# Allow release builds and screenshots in specific directories
+!builds/
+!builds/**/*.apk
+!builds/**/*.aab
+!screenshots/
+!screenshots/**/*.png
+!screenshots/**/*.jpg
+!screenshots/**/*.jpeg
+
 # node.js
 #
 node_modules/
