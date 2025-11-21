@@ -24,6 +24,19 @@ A React Native application for discovering and managing events using the Ticketm
 
 ## 📸 Screenshots
 
+> 📝 **Note:** Screenshots will be added soon. To add screenshots:
+> 1. Take screenshots of your app (see [screenshots/README.md](./screenshots/README.md) for guidelines)
+> 2. Save them in the `screenshots/` directory with these names:
+>    - `splash.png` - Splash screen
+>    - `login.png` - Login screen
+>    - `signup.png` - Signup screen
+>    - `home.png` - Home screen with event search
+>    - `event-details.png` - Event details screen with map
+>    - `profile.png` - Profile screen with settings
+>    - `event-card.png` - Event card component
+> 3. Uncomment the screenshot section below in the README
+
+<!-- Screenshots section - Uncomment when images are added
 <div align="center">
 
 ### Splash Screen
@@ -39,8 +52,7 @@ A React Native application for discovering and managing events using the Ticketm
 ![Profile Screen](screenshots/profile.png) | ![Event Card](screenshots/event-card.png)
 
 </div>
-
-> 📝 **Note:** Screenshots are located in the `screenshots/` directory. Add your app screenshots there to display them here.
+-->
 
 ## Features
 
