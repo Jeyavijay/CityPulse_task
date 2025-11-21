@@ -1,0 +1,69 @@
+{
+  "home": {
+    "title": "بحث عن الفعاليات",
+    "subtitle": "اكتشف الفعاليات في مدينتك",
+    "noEvents": "لم يتم العثور على فعاليات. جرب البحث!",
+    "searchKeyword": "البحث بالكلمة المفتاحية",
+    "searchCity": "المدينة",
+    "tabTitle": "الرئيسية"
+  },
+  "login": {
+    "title": "مرحباً بعودتك",
+    "subtitle": "قم بتسجيل الدخول للمتابعة",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "button": "تسجيل الدخول",
+    "signupLink": "ليس لديك حساب؟ سجل الآن"
+  },
+  "signup": {
+    "title": "إنشاء حساب",
+    "subtitle": "سجل للبدء",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "button": "التسجيل",
+    "loginLink": "لديك حساب بالفعل؟ تسجيل الدخول"
+  },
+  "eventDetails": {
+    "date": "التاريخ",
+    "venue": "المكان",
+    "description": "الوصف",
+    "location": "الموقع",
+    "enableLocation": "تفعيل الموقع",
+    "distanceAway": "بعيداً",
+    "dateNotAvailable": "التاريخ غير متاح",
+    "venueNotAvailable": "المكان غير متاح",
+    "addressNotAvailable": "العنوان غير متاح"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "tabTitle": "الملف الشخصي",
+    "email": "البريد الإلكتروني",
+    "userId": "معرف المستخدم",
+    "favourites": "المفضلة",
+    "events": "فعاليات",
+    "notAvailable": "غير متاح",
+    "arabicRTL": "العربية (من اليمين لليسار)",
+    "biometric": "المصادقة البيومترية",
+    "enabled": "مفعل",
+    "disabled": "معطل",
+    "biometricAuthReason": "قم بالمصادقة لتفعيل تسجيل الدخول البيومتري",
+    "biometricEnabled": "تم تفعيل المصادقة البيومترية",
+    "biometricEnabledMessage": "تم تفعيل المصادقة البيومترية. سيُطلب منك المصادقة عند فتح التطبيق.",
+    "biometricError": "خطأ في المصادقة البيومترية",
+    "biometricAuthFailed": "فشلت المصادقة البيومترية. يرجى المحاولة مرة أخرى.",
+    "logout": "تسجيل الخروج",
+    "logoutConfirm": "هل أنت متأكد أنك تريد تسجيل الخروج؟",
+    "logoutCancel": "إلغاء",
+    "languageChanged": "تم تغيير اللغة",
+    "languageChangedMessage": "يرجى إعادة تشغيل التطبيق لتطبيق التغييرات.",
+    "restart": "إعادة التشغيل",
+    "cancel": "إلغاء"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "retry": "إعادة المحاولة"
+  }
+}
+

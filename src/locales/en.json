@@ -1,0 +1,69 @@
+{
+  "home": {
+    "title": "Search Events",
+    "subtitle": "Find events in your city",
+    "noEvents": "No events found. Try searching!",
+    "searchKeyword": "Search by keyword",
+    "searchCity": "City",
+    "tabTitle": "Home"
+  },
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Sign in to continue",
+    "email": "Email",
+    "password": "Password",
+    "button": "Log In",
+    "signupLink": "Don't have an account? Sign up"
+  },
+  "signup": {
+    "title": "Create Account",
+    "subtitle": "Sign up to get started",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "button": "Sign Up",
+    "loginLink": "Already have an account? Login"
+  },
+  "eventDetails": {
+    "date": "Date",
+    "venue": "Venue",
+    "description": "Description",
+    "location": "Location",
+    "enableLocation": "Enable Location",
+    "distanceAway": "away",
+    "dateNotAvailable": "Date not available",
+    "venueNotAvailable": "Venue not available",
+    "addressNotAvailable": "Address not available"
+  },
+  "profile": {
+    "title": "Profile",
+    "tabTitle": "Profile",
+    "email": "Email",
+    "userId": "User ID",
+    "favourites": "Favourites",
+    "events": "events",
+    "notAvailable": "Not available",
+    "arabicRTL": "Arabic (RTL)",
+    "biometric": "Biometric Authentication",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "biometricAuthReason": "Authenticate to enable biometric login",
+    "biometricEnabled": "Biometric Enabled",
+    "biometricEnabledMessage": "Biometric authentication has been enabled. You will be asked to authenticate when opening the app.",
+    "biometricError": "Biometric Error",
+    "biometricAuthFailed": "Biometric authentication failed. Please try again.",
+    "logout": "Logout",
+    "logoutConfirm": "Are you sure you want to logout?",
+    "logoutCancel": "Cancel",
+    "languageChanged": "Language Changed",
+    "languageChangedMessage": "Please restart the app for changes to take effect.",
+    "restart": "Restart",
+    "cancel": "Cancel"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry"
+  }
+}
+

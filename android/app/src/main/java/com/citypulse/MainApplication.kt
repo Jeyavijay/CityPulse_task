@@ -1,6 +1,7 @@
-package com.citypulse
+package com.citypulse.uae.com
 
 import android.app.Application
+import com.citypulse.uae.com.BuildConfig
 import com.facebook.react.PackageList
 import com.facebook.react.ReactApplication
 import com.facebook.react.ReactHost

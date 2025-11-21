@@ -1,4 +1,4 @@
-package com.citypulse
+package com.citypulse.uae.com
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
